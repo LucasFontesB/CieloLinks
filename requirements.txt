@@ -1,0 +1,8 @@
+# Interface gráfica
+PyQt6==6.7.1
+
+# Requisições HTTP (Cielo API)
+requests==2.32.3
+
+# Variáveis de ambiente
+python-dotenv==1.0.1
